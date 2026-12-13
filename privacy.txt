@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>dime-fills privacy policy</title></head>
+<body>
+<h1>dime-fills privacy policy</h1>
+<p>dime-fills is a personal tool used only by its owner. It is not offered to anyone else.</p>
+<ul>
+<li><b>What it reads:</b> with read-only Gmail access, it reads only trade confirmation emails from the owner's broker in the owner's own account.</li>
+<li><b>What it keeps:</b> trade details (ticker, side, quantity, price, fees, date) in the owner's private GitHub repository.</li>
+<li><b>Sharing:</b> no data is sold, shared or sent to anyone else.</li>
+<li><b>No changes:</b> it cannot send, delete or change any email.</li>
+<li><b>Removing access:</b> the owner can remove access at any time at https://myaccount.google.com/permissions.</li>
+</ul>
+</body></html>

@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>dime-fills</title></head>
+<body>
+<h1>dime-fills</h1>
+<p>dime-fills is a personal tool used only by its owner. It reads the owner's own trade confirmation emails from their broker in their own Gmail account, so their private trading records stay up to date.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body></html>
